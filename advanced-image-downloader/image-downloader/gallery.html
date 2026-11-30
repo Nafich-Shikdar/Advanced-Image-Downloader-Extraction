@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<title>Advanced Image Downloader</title>
+<link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+<header>
+  <h1>Advanced Image Downloader</h1>
+  <div class="row">
+    <label>Format
+      <select id="format">
+        <option value="original">Original (যেমন আছে)</option>
+        <option value="jpg">JPG</option>
+        <option value="png">PNG</option>
+        <option value="webp">WEBP</option>
+        <option value="pdf">PDF (প্রতি ছবি আলাদা)</option>
+      </select></label>
+    <label>Quality <input id="quality" type="range" min="40" max="100" value="92"><output id="qualityOut">92%</output></label>
+    <label>সর্বোচ্চ width (px) <input id="maxWidth" type="number" min="0" placeholder="আসল"></label>
+    <label>ফাইলের নাম <input id="prefix" type="text" placeholder="আসল নাম"></label>
+  </div>
+  <div class="row">
+    <label>Min width <input id="minW" type="number" min="0" value="100"></label>
+    <label>Min height <input id="minH" type="number" min="0" value="100"></label>
+    <label>ধরন <select id="typeFilter"><option value="">সব</option></select></label>
+    <label>খুঁজুন <input id="search" type="search" placeholder="নাম বা link"></label>
+    <button id="rescan">আবার scan</button>
+    <button id="scroll">Scroll করে আরও ছবি আনুন</button>
+  </div>
+  <div class="row">
+    <button id="selectAll">সব select</button>
+    <button id="selectNone">Select বাতিল</button>
+    <button id="download" class="primary">Download</button>
+    <button id="zip" class="primary">ZIP download</button>
+    <span id="status" role="status"></span>
+  </div>
+</header>
+<main id="grid"></main>
+<script src="lib.js"></script>
+<script src="scanner.js"></script>
+<script src="gallery.js"></script>
+</body>
+</html>
